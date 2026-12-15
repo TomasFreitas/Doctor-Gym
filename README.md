@@ -1,9 +1,19 @@
+<div align="center">
+
 # Doctor Gym
+
+**Gestão de academia com acessos para recepção, professor e aluno.**
+
+[![Abrir agora](https://img.shields.io/badge/ABRIR_AGORA-no_navegador-eb559b?style=for-the-badge)](https://tomasfreitas.github.io/Doctor-Gym/)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+[![Tela inicial](docs/screenshots/inicio.png)](https://tomasfreitas.github.io/Doctor-Gym/)
+
+</div>
 
 Sistema web de gestão de academia com três perfis de acesso: **Recepção**, **Professor** e **Aluno**.
 Feito em HTML, CSS e JavaScript puro, sem dependências. Os dados ficam salvos no navegador (`localStorage`).
-
-**Acesse online:** https://tomasfreitas.github.io/Doctor-Gym/
 
 ## Como rodar
 
